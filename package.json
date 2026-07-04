@@ -1,0 +1,8 @@
+{
+  "name": "billionaire-trust-wallet",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server -p 3000"
+  }
+}

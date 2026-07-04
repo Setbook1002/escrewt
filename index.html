@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Billionaire Trust Wallet</title>
+  <meta name="description"
+    content="Billionaire Trust Wallet is a secure escrow marketplace with wallet funding, buyer and seller protection, and hybrid release workflows." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home">
+          <img class="brand-logo" src="assets/phintech-logo.svg" alt="Phintech logo" />
+          <span>Billionaire Trust Wallet</span>
+        </a>
+        <div class="nav-links" id="desktopNav">
+          <a href="#marketplace">Marketplace</a>
+          <a href="#howItWorks">How it works</a>
+          <a href="#fees">Fees</a>
+          <a href="#security">Security</a>
+          <a href="#about">Resources</a>
+        </div>
+        <div class="nav-actions">
+          <a class="button button-secondary" id="signInLink" href="#login">Log in</a>
+          <a class="button button-primary" id="signUpLink" href="#login">Sign up</a>
+          <a class="button button-secondary hidden" id="dashboardLink" href="#dashboard">Dashboard</a>
+          <a class="button button-secondary hidden" id="adminLink" href="#admin">Seller tools</a>
+          <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu"
+            aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#escrow">Escrow Services</a>
+        <a href="#wallet">Wallet</a>
+        <a href="#fees">Fees</a>
+        <a href="#about">About</a>
+        <a href="https://wa.me/254734535959" target="_blank" rel="noopener noreferrer">Support</a>
+        <a id="mobileSignInLink" href="#login">Login</a>
+        <a id="mobileDashboardLink" class="hidden" href="#dashboard">Dashboard</a>
+        <a id="mobileAdminLink" class="hidden" href="#admin">Seller tools</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow">The open escrow marketplace</p>
+          <h1>Trade.
+            <span>Trust.</span>
+            Transform.
+          </h1>
+          <p class="hero-text">
+            Billionaire Trust Wallet is the open escrow marketplace for physical goods, digital assets, and services.
+            Trusted by traders. Built for the future.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#marketplace">Start trading</a>
+            <a class="button button-ghost" href="#marketplace">Explore marketplace</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="hero-highlight-item"><strong>24/7</strong><span>Secure escrow</span></div>
+            <div class="hero-highlight-item"><strong>50K+</strong><span>Global traders</span></div>
+            <div class="hero-highlight-item"><strong>$2.4B+</strong><span>Transactions</span></div>
+          </div>
+        </div>
+        <div class="hero-visual-panel">
+          <div class="vault-shell">
+            <div class="vault-center">
+              <div class="vault-door"></div>
+              <div class="vault-badge">BT</div>
+            </div>
+            <div class="vault-ring"></div>
+            <div class="vault-lens"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container feature-strip">
+        <article class="feature-card fee-card">
+          <p class="eyebrow">Platform fee</p>
+          <h2>30%</h2>
+          <p>Applies to each successful transaction and supports secure, scalable trades for every trader.</p>
+        </article>
+        <article class="feature-card feature-list">
+          <div class="feature-item"><span class="feature-icon">✓</span><p>No hidden costs</p></div>
+          <div class="feature-item"><span class="feature-icon">✓</span><p>Dispute protection</p></div>
+          <div class="feature-item"><span class="feature-icon">✓</span><p>Global access</p></div>
+          <div class="feature-item"><span class="feature-icon">✓</span><p>Built for trust</p></div>
+        </article>
+      </section>
+
+      <section class="container seller-tier-section">
+        <div class="section-heading">
+          <p class="eyebrow">Seller tiers</p>
+          <h2>Choose the right seller level</h2>
+        </div>
+        <div class="seller-tier-grid">
+          <article class="deal-card">
+            <h3>Basic</h3>
+            <p>Urgent verified sellers pay <strong>$10</strong> per subscription.</p>
+          </article>
+          <article class="deal-card">
+            <h3>Gold</h3>
+            <p>Business verified sellers pay <strong>$50</strong> per subscription.</p>
+          </article>
+          <article class="deal-card">
+            <h3>Platinum</h3>
+            <p>Premium sellers pay <strong>$100</strong> per subscription.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="howItWorks" class="container section-grid deal-grid">
+        <article class="deal-card">
+          <h3>Physical Goods</h3>
+          <p>From electronics to heavy machinery, trade physical products globally with escrow protection.</p>
+          <a class="link-button" href="#marketplace">Browse Goods →</a>
+        </article>
+        <article class="deal-card">
+          <h3>Digital Assets</h3>
+          <p>Buy and sell crypto, NFTs, accounts, domains, and more — all in one secure place.</p>
+          <a class="link-button" href="#marketplace">Explore Assets →</a>
+        </article>
+        <article class="deal-card">
+          <h3>Services</h3>
+          <p>From freelance services to enterprise solutions, find and pay with complete peace of mind.</p>
+          <a class="link-button" href="#marketplace">Find Services →</a>
+        </article>
+      </section>
+
+      <section id="login" class="container panel">
+        <div class="section-heading">
+          <p class="eyebrow">Access</p>
+          <h2>Secure login and account access</h2>
+        </div>
+        <div id="authStatus" class="status-message" role="status">Sign in to access your wallet, marketplace offers, complaints, and admin tools.</div>
+        <div class="auth-grid">
+          <form id="loginForm" class="stacked-form">
+            <h3>Login</h3>
+            <label>
+              Role
+              <select id="loginRole">
+                <option value="buyer">Buyer</option>
+                <option value="seller">Seller</option>
+              </select>
+            </label>
+            <label>
+              Email
+              <input id="loginEmail" type="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Password
+              <input id="loginPassword" type="password" placeholder="••••••••" />
+            </label>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Sign in</button>
+              <button id="logoutButton" class="button button-secondary" type="button">Log out</button>
+            </div>
+          </form>
+          <form id="registerForm" class="stacked-form">
+            <h3>Create account</h3>
+            <label>
+              Full name
+              <input id="registerName" type="text" placeholder="Alicia Reed" />
+            </label>
+            <label>
+              Role
+              <select id="registerRole">
+                <option value="buyer">Buyer</option>
+                <option value="seller">Seller</option>
+              </select>
+            </label>
+            <label>
+              Email
+              <input id="registerEmail" type="email" placeholder="alicia@phintech.com" />
+            </label>
+            <label>
+              Phone
+              <input id="registerPhone" type="tel" placeholder="+1 555 000 0000" />
+            </label>
+            <label>
+              Password
+              <input id="registerPassword" type="password" placeholder="Create a password" />
+            </label>
+            <button class="button button-secondary" type="submit">Create account</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="dashboard" class="container panel hidden">
+        <div class="section-heading">
+          <p class="eyebrow">Dashboard</p>
+          <h2>Your activity center</h2>
+        </div>
+        <div id="dashboardGrid" class="dashboard-grid"></div>
+      </section>
+
+      <section id="admin" class="container panel hidden">
+        <div class="section-heading">
+          <p class="eyebrow">Seller tools</p>
+          <h2>Operations dashboard for seller oversight</h2>
+        </div>
+        <div id="adminPanel" class="admin-grid"></div>
+      </section>
+
+      <section id="wallet" class="container panel">
+        <div class="section-heading">
+          <p class="eyebrow">Wallet hub</p>
+          <h2>Fund, hold, and withdraw with confidence</h2>
+        </div>
+        <div id="statusMessage" class="status-message" role="status">Wallet ready. Pick a funding or withdrawal method
+          to get started.</div>
+        <div class="wallet-shell">
+          <div class="tabs" role="tablist" aria-label="Wallet actions">
+            <button class="tab active" data-target="depositPanel">Deposit</button>
+            <button class="tab" data-target="withdrawPanel">Withdraw</button>
+            <button class="tab" data-target="transferPanel">Transfer</button>
+            <button class="tab" data-target="escrowPanel">Escrow</button>
+          </div>
+
+          <div class="tab-panel active" id="depositPanel">
+            <form id="depositForm" class="stacked-form">
+              <label>
+                Method
+                <select id="depositMethod">
+                  <option value="USDT">USDT</option>
+                  <option value="BTC">BTC</option>
+                  <option value="Visa">Visa</option>
+                  <option value="Mastercard">Mastercard</option>
+                  <option value="Bank">Bank transfer</option>
+                </select>
+              </label>
+              <label>
+                Amount
+                <input id="depositAmount" type="number" min="10" step="1" value="" placeholder="Enter amount" />
+              </label>
+              <div id="depositDetails" class="method-details"></div>
+              <button class="button button-primary" type="submit">Add to wallet</button>
+            </form>
+            <div class="quote-card">
+              <p>Platform fee</p>
+              <strong id="depositFee">—</strong>
+              <p>Wallet credit</p>
+              <strong id="depositCredit">—</strong>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="withdrawPanel">
+            <form id="withdrawForm" class="stacked-form">
+              <label>
+                Method
+                <select id="withdrawMethod">
+                  <option value="USDT">USDT address</option>
+                  <option value="Mobile Money">Mobile money</option>
+                  <option value="Direct Deposit">Direct deposit</option>
+                </select>
+              </label>
+              <label>
+                Amount
+                <input id="withdrawAmount" type="number" min="10" step="1" value="" placeholder="Enter amount" />
+              </label>
+              <div id="withdrawDetails" class="method-details"></div>
+              <button class="button button-secondary" type="submit">Request withdrawal</button>
+            </form>
+            <div class="quote-card">
+              <p>Service fee</p>
+              <strong id="withdrawFee">—</strong>
+              <p>Net payout</p>
+              <strong id="withdrawPayout">—</strong>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="transferPanel">
+            <form id="transferForm" class="stacked-form">
+              <label>
+                Recipient
+                <input id="transferRecipient" type="email" placeholder="seller@phintech.com" />
+              </label>
+              <label>
+                Amount
+                <input id="transferAmount" type="number" min="10" step="1" value="" placeholder="Enter amount" />
+              </label>
+              <button class="button button-secondary" type="submit">Send transfer</button>
+            </form>
+            <div class="quote-card">
+              <p>Internal transfer</p>
+              <strong>Fast wallet-to-wallet movement</strong>
+              <p>Transfers are logged instantly for both parties.</p>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="escrowPanel">
+            <div class="escrow-summary">
+              <div>
+                <p>Escrow released</p>
+                <h3 id="releasedValue">—</h3>
+              </div>
+              <div>
+                <p>Pending review</p>
+                <h3 id="pendingValue">—</h3>
+              </div>
+            </div>
+            <p class="muted">The wallet protects buyers until delivery is confirmed and the seller is paid after
+              approval.</p>
+            <div class="wallet-footer">
+              <h3>Recent activity</h3>
+              <div id="transactionsList" class="stack-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="escrow" class="container panel">
+        <div class="section-heading">
+          <p class="eyebrow">Escrow services</p>
+          <h2>New transaction, select seller, and proof review</h2>
+        </div>
+        <div class="escrow-form-grid">
+          <form id="escrowForm" class="stacked-form">
+            <label>
+              Transaction description
+              <input id="escrowDescription" type="text" placeholder="Describe the transaction" />
+            </label>
+            <label>
+              Select seller
+              <select id="escrowSeller">
+                <option value="seller-one">Seller One</option>
+                <option value="seller-two">Seller Two</option>
+                <option value="seller-three">Seller Three</option>
+              </select>
+            </label>
+            <label>
+              Amount
+              <input id="escrowAmount" type="number" min="1" step="1" placeholder="Transaction amount" />
+            </label>
+            <label>
+              Proof of transaction
+              <textarea id="escrowProof" rows="3" placeholder="Add proof or notes for the transaction."></textarea>
+            </label>
+            <button class="button button-primary" id="createEscrowButton" type="button">Create transaction</button>
+          </form>
+          <div class="escrow-info">
+            <h3>Wallet powered fintech platform</h3>
+            <p>Manage escrow transactions with proof validation and secure wallet release controls.</p>
+          </div>
+        </div>
+        <div id="ordersGrid" class="orders-grid"></div>
+      </section>
+
+      <section id="marketplace" class="container panel">
+        <div class="section-heading">
+          <p class="eyebrow">Marketplace</p>
+          <h2>Browse physical goods, digital goods, and services</h2>
+        </div>
+        <div class="marketplace-shell">
+          <div class="marketplace-controls">
+            <div class="role-switch" role="tablist" aria-label="Marketplace role">
+              <button type="button" class="tab role-tab active" data-role="buyer">Buyer</button>
+              <button type="button" class="tab role-tab" data-role="seller">Seller</button>
+            </div>
+            <div class="category-filter" id="categoryFilter">
+              <button type="button" class="category-chip active" data-category="all">All</button>
+              <button type="button" class="category-chip" data-category="physical">Physical goods</button>
+              <button type="button" class="category-chip" data-category="digital">Digital goods</button>
+              <button type="button" class="category-chip" data-category="accounts">Accounts</button>
+              <button type="button" class="category-chip" data-category="crypto">Crypto</button>
+              <button type="button" class="category-chip" data-category="service">Services</button>
+            </div>
+          </div>
+
+          <div id="sellerItemPanel" class="seller-item-panel hidden">
+            <form id="sellerItemForm" class="stacked-form">
+              <h3>Add a new item</h3>
+              <label>
+                Item title
+                <input id="sellerItemTitle" type="text" placeholder="Studio lighting kit" />
+              </label>
+              <label>
+                Category
+                <select id="sellerItemCategory">
+                  <option value="physical">Physical goods</option>
+                  <option value="digital">Digital goods</option>
+                  <option value="accounts">Accounts</option>
+                  <option value="crypto">Crypto</option>
+                  <option value="service">Services</option>
+                </select>
+              </label>
+              <label>
+                Price
+                <input id="sellerItemPrice" type="number" min="1" step="1" placeholder="250" />
+              </label>
+              <label>
+                Description
+                <textarea id="sellerItemDescription" rows="3" placeholder="Describe the item or service for buyers."></textarea>
+              </label>
+              <button class="button button-primary" type="submit">List item</button>
+            </form>
+          </div>
+
+          <div id="listingGrid" class="listing-grid"></div>
+        </div>
+      </section>
+
+      <section id="fees" class="container panel">
+        <div class="section-heading">
+          <p class="eyebrow">Fees</p>
+          <h2>Payment methods and subscription tiers</h2>
+        </div>
+        <div class="fees-grid">
+          <article class="deal-card">
+            <h3>Payment methods</h3>
+            <p>Gold and Black Plaid are available as premium payment options.</p>
+          </article>
+          <article class="deal-card">
+            <h3>Seller subscriptions</h3>
+            <p>Basic - $10, Gold - $50, Platinum - $100.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="container panel">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Learn about the platform and get support</h2>
+        </div>
+        <div class="complaints-shell">
+          <form id="complaintForm" class="stacked-form">
+            <label>
+              Subject
+              <input id="complaintSubject" type="text" placeholder="Late delivery or refund request" />
+            </label>
+            <label>
+              Amount
+              <input id="complaintAmount" type="number" min="1" step="1" placeholder="Enter amount" />
+            </label>
+            <label>
+              Details
+              <textarea id="complaintDetails" rows="4" placeholder="Describe the issue and attach evidence in your workflow."></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Open complaint</button>
+          </form>
+          <div id="complaintsList" class="stack-list"></div>
+        </div>
+      </section>
+
+      <section id="security" class="container panel trust-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Security & compliance</p>
+          <h2>Built for safety, flexibility, and global payouts</h2>
+        </div>
+        <div class="trust-grid">
+          <article>
+            <h3>Tiered seller access</h3>
+            <p>New sellers start with limits while verified sellers unlock larger trade volume.</p>
+          </article>
+          <article>
+            <h3>Multiple withdrawal paths</h3>
+            <p>Withdraw to USDT, mobile money, or direct deposit using routing and account information.</p>
+          </article>
+          <article>
+            <h3>Secure for both sides</h3>
+            <p>Buyer and seller confirmations are required before a release is completed.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© 2026 Billionaire Trust Wallet. Secure escrow for modern digital trade.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
